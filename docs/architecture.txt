@@ -1,0 +1,25 @@
+SanjeevAI High-Level Architecture
+
+[Frontend / Mobile App]
+        |
+        v
+[API Gateway - Flask Backend]
+        |
+        |-- Patient Management
+        |-- Donor Registry
+        |-- Hospital Dashboard
+        |
+        v
+[AI & Intelligence Layer]
+        |-- Predictive Analytics (Blood Demand)
+        |-- Anemia Screening (CV)
+        |-- Donor Matching (ML)
+        |-- HLA OCR + NLP
+        |
+        v
+[Encrypted Data Layer]
+        |-- PostgreSQL (Clinical Records)
+        |-- MongoDB (AI & Logs)
+        |
+        v
+[Cloud Infrastructure - AWS]
