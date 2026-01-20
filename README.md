@@ -39,3 +39,7 @@ Full MVP to be built during cohort phase.
 
 ## Team
 SanjeevAI – AI x MedTech Hackathon 2025
+Harish Madhavan S
+Shrihari Gururajan
+Mrithul A R
+A S Vinochan Sriram
